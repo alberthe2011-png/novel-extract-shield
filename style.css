@@ -2,3 +2,4 @@
 .nes-container .nes-buttons { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
 .nes-container .ne-status { margin-top:8px; font-size:12px; opacity:.85; white-space:pre-wrap; }
 .nes-container select, .nes-container textarea { width:100%; }
+.nes-container .ne-log { max-height:150px; overflow:auto; }
