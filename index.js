@@ -4,6 +4,7 @@ import { LEGEND_SOFT, LEGEND_HARD, buildMasker, isRefusal, scanLexicon } from '.
 
 const MODULE = 'nes_shield';
 const ext = (extension_settings[MODULE] ??= { enabled: true, level: 'soft', custom: '', keepRecords: 300, records: [] });
+ext.records ??= []; ext.keepRecords ??= 300;
 const state = { hits: {}, blocks: 0, retries: 0, refusals: 0, maps: [], records: ext.records };
 
 const MARKERS_CHUNK = ['你是小说解析引擎', '【片段开始】'];
