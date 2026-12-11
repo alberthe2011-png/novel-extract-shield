@@ -1,0 +1,4 @@
+.nes-container label { display:block; margin-top:6px; }
+.nes-container .nes-buttons { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
+.nes-container .ne-status { margin-top:8px; font-size:12px; opacity:.85; white-space:pre-wrap; }
+.nes-container select, .nes-container textarea { width:100%; }
